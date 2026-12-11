@@ -4,6 +4,7 @@
 
 <br/>
 
+<a href="https://rajiya-portfolio-chi.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://github.com/patanrajiya04-design?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-6d28d9?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://bunkmeter-teal.vercel.app"><img alt="Bunkmeter live" src="https://img.shields.io/badge/Bunkmeter-live-0f766e?style=for-the-badge"/></a>
 <a href="https://hostelsplit-seven.vercel.app"><img alt="Hostelsplit live" src="https://img.shields.io/badge/Hostelsplit-live-0f766e?style=for-the-badge"/></a>
