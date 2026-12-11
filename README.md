@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Patan Rajiya, web developer. I build small, useful web apps for everyday college and hostel problems."/>
+<img src="assets/header.svg" width="100%" alt="Patan Rajiya, web developer. I build small, useful web apps for everyday college and hostel problems."/>
 
 <br/>
 

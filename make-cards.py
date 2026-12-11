@@ -42,7 +42,7 @@ code = [[("const ", VIOLET), ("developer = {", TEXT)],
 for i, parts in enumerate(code):
     spans = "".join(f'<tspan fill="{c}">{escape(t)}</tspan>' for t, c in parts)
     p.append(f'<text x="570" y="{112 + i * 24}" {mono} xml:space="preserve">{spans}</text>')
-save("hero", 270, p, "Patan Rajiya, web developer")
+save("header", 270, p, "Patan Rajiya, web developer")
 
 # About: three facts that can be checked on this profile
 p = []
