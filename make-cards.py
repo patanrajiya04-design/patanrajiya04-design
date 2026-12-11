@@ -16,14 +16,33 @@ def save(name, h, parts, label):
            f'font-family="{FONT}" role="img" aria-label="{escape(label)}">' + box(0.5, 0.5, 899, h - 1, INK, 18) + "".join(parts) + "</svg>")
     open(f"assets/{name}.svg", "w").write(svg)
 
-# Header
-p = [f'<circle cx="780" cy="60" r="150" fill="{VIOLET}" opacity=".10"/>',
-     f'<circle cx="850" cy="200" r="110" fill="{MINT}" opacity=".10"/>',
-     text(48, 88, "Patan Rajiya", 46, TEXT, 700),
-     f'<rect x="48" y="108" width="72" height="4" rx="2" fill="{MINT}"/>',
-     text(48, 150, "Web developer", 22, VIOLET, 600),
-     text(48, 186, "I build small, useful web apps for everyday college and hostel problems.", 17, MUTED)]
-save("hero", 220, p, "Patan Rajiya, web developer")
+# Header: name, rotating line, small code window
+css = ("<style>.r{opacity:0;animation:r 12s infinite}.r2{animation-delay:4s}.r3{animation-delay:8s}"
+       "@keyframes r{0%{opacity:0;transform:translateY(8px)}4%,30%{opacity:1;transform:none}34%,100%{opacity:0}}"
+       "@media (prefers-reduced-motion:reduce){.r{animation:none}.r1{opacity:1}}</style>")
+p = [css,
+     f'<circle cx="820" cy="30" r="170" fill="{VIOLET}" opacity=".10"/>',
+     f'<circle cx="560" cy="290" r="140" fill="{MINT}" opacity=".07"/>',
+     text(48, 78, "Hello, I'm", 18, MUTED),
+     text(48, 130, "Patan Rajiya", 48, TEXT, 700),
+     f'<rect x="48" y="150" width="72" height="4" rx="2" fill="{MINT}"/>',
+     text(48, 192, "Web developer", 22, VIOLET, 600)]
+for i, line in enumerate(["I build web apps for everyday college problems.",
+                          "React on the front, Firebase behind it.",
+                          "Simple screens that work well on a phone."]):
+    p.append(f'<g class="r r{i + 1}">' + text(48, 228, line, 17, TEXT) + "</g>")
+p.append(box(548, 52, 308, 176))
+p += [f'<circle cx="{570 + i * 18}" cy="74" r="5" fill="{c}"/>' for i, c in enumerate(["#f87171", AMBER, MINT])]
+mono = 'font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14"'
+code = [[("const ", VIOLET), ("developer = {", TEXT)],
+        [("  name: ", MUTED), ('"Rajiya"', MINT), (",", MUTED)],
+        [("  builds: ", MUTED), ('"web apps"', MINT), (",", MUTED)],
+        [("  stack: ", MUTED), ('["React", "Firebase"]', AMBER)],
+        [("};", TEXT)]]
+for i, parts in enumerate(code):
+    spans = "".join(f'<tspan fill="{c}">{escape(t)}</tspan>' for t, c in parts)
+    p.append(f'<text x="570" y="{112 + i * 24}" {mono} xml:space="preserve">{spans}</text>')
+save("hero", 270, p, "Patan Rajiya, web developer")
 
 # About: three facts that can be checked on this profile
 p = []
@@ -47,15 +66,16 @@ for i, (name, items, c) in enumerate(rows):
         x += w + 12
 save("stack", 216, p, "; ".join(f"{n}: {', '.join(i)}" for n, i, _ in rows))
 
-# Projects
-cards = [("Bunkmeter", VIOLET, ["How many classes can", "I skip and still keep", "75% attendance?"], "HTML · CSS · JavaScript"),
-         ("Hostelsplit", MINT, ["Shared expenses for a", "group, settled in as", "few payments as possible."], "React · Firebase"),
-         ("Seniornotes", AMBER, ["Interview experiences", "and subject tips that", "juniors can search."], "React · Firebase")]
-p = []
-for i, (name, c, lines, tech) in enumerate(cards):
-    x = 24 + i * 288
-    p += [box(x, 24, 276, 192), f'<rect x="{x + 22}" y="46" width="36" height="4" rx="2" fill="{c}"/>',
-          text(x + 22, 84, name, 22, TEXT, 700)]
-    p += [text(x + 22, 116 + j * 22, line, 15, MUTED) for j, line in enumerate(lines)]
-    p.append(text(x + 22, 196, tech, 13, c, 600))
-save("projects", 240, p, "Bunkmeter, Hostelsplit and Seniornotes")
+# Divider line between sections
+grad = (f'<defs><linearGradient id="g"><stop offset="0" stop-color="{VIOLET}" stop-opacity="0"/>'
+        f'<stop offset=".35" stop-color="{VIOLET}"/><stop offset=".65" stop-color="{MINT}"/>'
+        f'<stop offset="1" stop-color="{MINT}" stop-opacity="0"/></linearGradient></defs>')
+open("assets/divider.svg", "w").write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 12" width="900" height="12">'
+    + grad + '<rect y="5" width="900" height="2" fill="url(#g)"/></svg>')
+
+# Closing card
+save("footer", 130, [f'<circle cx="120" cy="130" r="110" fill="{VIOLET}" opacity=".10"/>',
+     f'<circle cx="790" cy="0" r="100" fill="{MINT}" opacity=".10"/>',
+     text(450, 60, "Thanks for visiting", 26, TEXT, 700, "middle"),
+     text(450, 92, "Try an app above, and open an issue if something could be better.", 15, MUTED, 400, "middle")],
+     "Thanks for visiting")
