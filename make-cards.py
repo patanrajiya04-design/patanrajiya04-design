@@ -17,7 +17,7 @@ def save(name, h, parts, label):
     open(f"assets/{name}.svg", "w").write(svg)
 
 # Header: name, rotating line, small code window
-css = ("<style>.r{opacity:0;animation:r 12s infinite}.r2{animation-delay:4s}.r3{animation-delay:8s}"
+css = ("<style>.r{opacity:0;animation:r 12s infinite}.r1{animation-delay:-1s}.r2{animation-delay:3s}.r3{animation-delay:7s}"
        "@keyframes r{0%{opacity:0;transform:translateY(8px)}4%,30%{opacity:1;transform:none}34%,100%{opacity:0}}"
        "@media (prefers-reduced-motion:reduce){.r{animation:none}.r1{opacity:1}}</style>")
 p = [css,
