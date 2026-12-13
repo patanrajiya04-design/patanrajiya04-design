@@ -6,6 +6,7 @@
 
 <a href="https://rajiya-portfolio-chi.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://github.com/patanrajiya04-design?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-6d28d9?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://phishguard-scan-virid.vercel.app"><img alt="PhishGuard live" src="https://img.shields.io/badge/PhishGuard-live-0f766e?style=for-the-badge"/></a>
 <a href="https://civicx-silk.vercel.app"><img alt="CivicX live" src="https://img.shields.io/badge/CivicX-live-0f766e?style=for-the-badge"/></a>
 <a href="https://bunkmeter-teal.vercel.app"><img alt="Bunkmeter live" src="https://img.shields.io/badge/Bunkmeter-live-0f766e?style=for-the-badge"/></a>
 <a href="https://hostelsplit-seven.vercel.app"><img alt="Hostelsplit live" src="https://img.shields.io/badge/Hostelsplit-live-0f766e?style=for-the-badge"/></a>
@@ -74,6 +75,15 @@ I like taking a problem people around me actually have and turning it into a web
 <p align="center">Report local problems on a live map, back the ones you share, and follow each fix.</p>
 <p align="center"><sub>Node.js · Express · SQLite · Leaflet</sub></p>
 <p align="center"><a href="https://civicx-silk.vercel.app"><b>Live app</b></a> · <a href="https://github.com/patanrajiya04-design/civicx"><b>Code</b></a></p>
+</td>
+</tr>
+<tr>
+<td colspan="3" align="center">
+<a href="https://phishguard-scan-virid.vercel.app"><img src="assets/shot-phishguard.png" width="50%" alt="PhishGuard screen"/></a>
+<h3 align="center">PhishGuard</h3>
+<p align="center">Upload an email, get a risk score and plain-English reasons. Nothing in the email is ever opened.</p>
+<p align="center"><sub>Python · FastAPI · React · TypeScript</sub></p>
+<p align="center"><a href="https://phishguard-scan-virid.vercel.app"><b>Live app</b></a> · <a href="https://github.com/patanrajiya04-design/phishguard"><b>Code</b></a></p>
 </td>
 </tr>
 </table>
