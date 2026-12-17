@@ -13,8 +13,18 @@
 <a href="https://hostelsplit-seven.vercel.app"><img alt="Hostelsplit live" src="https://img.shields.io/badge/Hostelsplit-live-0f766e?style=for-the-badge"/></a>
 <a href="https://seniornotes-seven.vercel.app"><img alt="Seniornotes live" src="https://img.shields.io/badge/Seniornotes-live-0f766e?style=for-the-badge"/></a>
 
-<sub><a href="#about">About</a> · <a href="#stack">Stack</a> · <a href="#projects">Projects</a> · <a href="#how">How it works</a></sub>
+<sub><a href="#featured">Featured</a> · <a href="#about">About</a> · <a href="#stack">Stack</a> · <a href="#projects">Projects</a> · <a href="#how">How it works</a></sub>
 
+</div>
+
+<div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
+
+<a id="featured"></a>
+
+<div align="center">
+<a href="https://github.com/patanrajiya04-design/WTN-FullStack-Practice"><img src="assets/featured-wtn.png" width="100%" alt="Featured project: WTN Full Stack Practice. 34 projects, 3 roles and 63 tests, built with Java, Spring Boot, MySQL, Kafka, React and Angular."/></a>
+
+<a href="https://github.com/patanrajiya04-design/WTN-FullStack-Practice"><b>Open the repository</b></a> · <a href="https://github.com/patanrajiya04-design/WTN-FullStack-Practice/tree/main/Capstone-Project"><b>See the capstone</b></a>
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
