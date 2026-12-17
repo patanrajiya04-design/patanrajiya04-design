@@ -46,15 +46,16 @@ save("header", 270, p, "Patan Rajiya, web developer")
 
 # About: three facts that can be checked on this profile
 p = []
-for i, (big, small, c) in enumerate([("3", "apps deployed and live", VIOLET), ("2", "apps with Google sign-in", MINT), ("3", "projects with logic tests", AMBER)]):
-    x = 24 + i * 288
-    p += [box(x, 24, 276, 112), text(x + 138, 78, big, 40, c, 700, "middle"), text(x + 138, 112, small, 15, MUTED, 400, "middle")]
-save("about", 160, p, "3 apps deployed, 2 with Google sign-in, 3 with logic tests")
+for i, (big, small, c) in enumerate([("3", "apps deployed and live", VIOLET), ("2", "apps with Google sign-in", MINT), ("3", "projects with logic tests", AMBER), ("34", "lab projects in one repo", VIOLET)]):
+    x = 24 + i * 216
+    p += [box(x, 24, 204, 112), text(x + 102, 78, big, 40, c, 700, "middle"), text(x + 102, 112, small, 14, MUTED, 400, "middle")]
+save("about", 160, p, "3 apps deployed, 2 with Google sign-in, 3 with logic tests, 34 lab projects in one repo")
 
 # Stack
-rows = [("Frontend", ["JavaScript", "React", "HTML", "CSS"], VIOLET),
-        ("Backend", ["Firebase Auth", "Cloud Firestore", "Security rules"], MINT),
-        ("Tools", ["Vite", "Git", "GitHub", "Vercel"], AMBER)]
+rows = [("Frontend", ["JavaScript", "TypeScript", "React", "Angular", "HTML", "CSS"], VIOLET),
+        ("Backend", ["Java", "Spring Boot", "MySQL", "Kafka"], MINT),
+        ("Cloud", ["Firebase Auth", "Cloud Firestore", "Security rules"], MINT),
+        ("Tools", ["Vite", "Maven", "Docker", "Git", "GitHub", "Vercel"], AMBER)]
 p = []
 for i, (name, items, c) in enumerate(rows):
     y = 24 + i * 60
@@ -64,7 +65,7 @@ for i, (name, items, c) in enumerate(rows):
         w = len(item) * 9 + 34
         p += [box(x, y + 2, w, 40, PANEL, 20), text(x + w / 2, y + 27, item, 15, TEXT, 500, "middle")]
         x += w + 12
-save("stack", 216, p, "; ".join(f"{n}: {', '.join(i)}" for n, i, _ in rows))
+save("stack", 276, p, "; ".join(f"{n}: {', '.join(i)}" for n, i, _ in rows))
 
 # Divider line between sections
 grad = (f'<defs><linearGradient id="g"><stop offset="0" stop-color="{VIOLET}" stop-opacity="0"/>'

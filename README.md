@@ -6,6 +6,7 @@
 
 <a href="https://rajiya-portfolio-chi.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://github.com/patanrajiya04-design?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-6d28d9?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/patanrajiya04-design/WTN-FullStack-Practice"><img alt="WTN Full Stack Practice" src="https://img.shields.io/badge/WTN%20Full%20Stack-34%20projects-6d28d9?style=for-the-badge"/></a>
 <a href="https://phishguard-scan-virid.vercel.app"><img alt="PhishGuard live" src="https://img.shields.io/badge/PhishGuard-live-0f766e?style=for-the-badge"/></a>
 <a href="https://civicx-silk.vercel.app"><img alt="CivicX live" src="https://img.shields.io/badge/CivicX-live-0f766e?style=for-the-badge"/></a>
 <a href="https://bunkmeter-teal.vercel.app"><img alt="Bunkmeter live" src="https://img.shields.io/badge/Bunkmeter-live-0f766e?style=for-the-badge"/></a>
@@ -84,6 +85,15 @@ I like taking a problem people around me actually have and turning it into a web
 <p align="center">Upload an email, get a risk score and plain-English reasons. Nothing in the email is ever opened.</p>
 <p align="center"><sub>Python · FastAPI · React · TypeScript</sub></p>
 <p align="center"><a href="https://phishguard-scan-virid.vercel.app"><b>Live app</b></a> · <a href="https://github.com/patanrajiya04-design/phishguard"><b>Code</b></a></p>
+</td>
+</tr>
+<tr>
+<td colspan="3" align="center">
+<a href="https://github.com/patanrajiya04-design/WTN-FullStack-Practice"><img src="assets/shot-wtn.jpg" width="50%" alt="Student Portal capstone: admin dashboard"/></a>
+<h3 align="center">WTN Full Stack Practice</h3>
+<p align="center">The Wipro TalentNext hands-on lab: 33 day-wise projects and a Student Portal capstone with JWT roles, Kafka notifications and a React front end.</p>
+<p align="center"><sub>Java · Spring Boot · MySQL · Kafka · React · Angular</sub></p>
+<p align="center"><a href="https://github.com/patanrajiya04-design/WTN-FullStack-Practice"><b>Code</b></a> · <a href="https://github.com/patanrajiya04-design/WTN-FullStack-Practice/tree/main/Capstone-Project"><b>Capstone</b></a></p>
 </td>
 </tr>
 </table>
