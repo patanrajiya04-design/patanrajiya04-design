@@ -26,7 +26,7 @@
 I like taking a problem people around me actually have and turning it into a web app they can open on their phone. My projects focus on clear screens, readable code and data that only the right people can change.
 
 <div align="center">
-<img src="assets/about.svg" width="100%" alt="3 apps deployed and live, 2 apps with Google sign-in, 3 projects with logic tests."/>
+<img src="assets/about.svg?v=2" width="100%" alt="3 apps deployed and live, 2 apps with Google sign-in, 3 projects with logic tests."/>
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
@@ -36,7 +36,7 @@ I like taking a problem people around me actually have and turning it into a web
 ## Tech stack
 
 <div align="center">
-<img src="assets/stack.svg" width="100%" alt="Frontend: JavaScript, React, HTML, CSS. Backend: Firebase Auth, Cloud Firestore, security rules. Tools: Vite, Git, GitHub, Vercel."/>
+<img src="assets/stack.svg?v=2" width="100%" alt="Frontend: JavaScript, React, HTML, CSS. Backend: Firebase Auth, Cloud Firestore, security rules. Tools: Vite, Git, GitHub, Vercel."/>
 </div>
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt=""/></div>
